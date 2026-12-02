@@ -210,4 +210,8 @@ During Milestone 5, I plan to:
 
 ---
 
-[Back to Main Project](../README.md)
+## Navigation
+
+- [Previous Milestone – Generate Security Events](../milestone-3-attacks/)
+- [Next Milestone – Final Testing and Results](../milestone-5-final-testing/)
+- [Back to Main Project](../README.md)
